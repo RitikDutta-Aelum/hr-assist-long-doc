@@ -1,0 +1,9 @@
+.env
+venv/
+__pycache__/
+uploads/*
+!uploads/.gitkeep
+*.pyc
+service-account*.json
+credentials*.json
+interview-mentor-408213-afd947d55b50.json

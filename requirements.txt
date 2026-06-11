@@ -1,0 +1,10 @@
+Flask
+python-dotenv
+google-cloud-documentai
+google-genai
+pinecone
+pypdf
+werkzeug
+sentence-transformers
+transformers
+torch
